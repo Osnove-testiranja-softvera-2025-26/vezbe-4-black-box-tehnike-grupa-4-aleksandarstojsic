@@ -1,0 +1,11 @@
+VALIDNE KLASE
+
+1. [0, 1500] - Predstavnik 750
+2. [1501, 5000] - Predstavnik 3500
+3. >5000 - Predstavnik 12500
+
+NEVALIDNE KLASE
+
+1. Aaa
+2. -200
+3. @
